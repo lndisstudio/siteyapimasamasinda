@@ -1,0 +1,65 @@
+[debug] [2026-04-26T10:17:17.690Z] ----------------------------------------------------------------------
+[debug] [2026-04-26T10:17:17.692Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Lndis\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start --only hosting
+[debug] [2026-04-26T10:17:17.692Z] CLI Version:   15.15.0
+[debug] [2026-04-26T10:17:17.692Z] Platform:      win32
+[debug] [2026-04-26T10:17:17.692Z] Node Version:  v24.14.1
+[debug] [2026-04-26T10:17:17.692Z] Time:          Sun Apr 26 2026 13:17:17 GMT+0300 (Türkiye Standart Saati)
+[debug] [2026-04-26T10:17:17.692Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-26T10:17:17.694Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-04-26T10:17:18.963Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-26T10:17:18.963Z] > authorizing via signed-in user (aks463341@gmail.com)
+[info] i  emulators: Starting emulators: hosting {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: hosting"}}
+[debug] [2026-04-26T10:17:18.969Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-04-26T10:17:18.970Z] [hosting] Hosting Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-04-26T10:17:18.970Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"hosting":[{"address":"127.0.0.1","family":"IPv4","port":5000}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-04-26T10:17:18.972Z] Write emulator hub locator at C:\Users\Lndis\AppData\Local\Temp\hub-rocket7plus.json
+[debug] [2026-04-26T10:17:18.976Z] Checked if tokens are valid: false, expires at: 1776363737540
+[debug] [2026-04-26T10:17:18.976Z] Checked if tokens are valid: false, expires at: 1776363737540
+[debug] [2026-04-26T10:17:18.976Z] > refreshing access token with scopes: []
+[debug] [2026-04-26T10:17:18.977Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-04-26T10:17:18.977Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-26T10:17:19.132Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-04-26T10:17:19.132Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-26T10:17:19.135Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/rocket7plus/sites 
+[debug] [2026-04-26T10:17:19.341Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-04-26T10:17:19.341Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2026-04-26T10:17:19.708Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/rocket7plus/sites 403
+[debug] [2026-04-26T10:17:19.708Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/rocket7plus/sites {"error":{"code":403,"message":"Permission 'firebasehosting.sites.get' denied on resource 'projects/rocket7plus' (or it may not exist)","status":"PERMISSION_DENIED"}}
+[debug] [2026-04-26T10:17:19.708Z] Failed to list hosting sites
+[debug] Request to https://firebasehosting.googleapis.com/v1beta1/projects/rocket7plus/sites had HTTP Error: 403, Permission 'firebasehosting.sites.get' denied on resource 'projects/rocket7plus' (or it may not exist)
+[debug] [2026-04-26T10:17:19.708Z] Checked if tokens are valid: true, expires at: 1777202238132
+[debug] [2026-04-26T10:17:19.708Z] Checked if tokens are valid: true, expires at: 1777202238132
+[debug] [2026-04-26T10:17:19.708Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/rocket7plus/webApps/-/config [none]
+[debug] [2026-04-26T10:17:20.122Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/rocket7plus/webApps/-/config 403
+[debug] [2026-04-26T10:17:20.122Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/rocket7plus/webApps/-/config {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-04-26T10:17:20.122Z] fetchWebSetup error: FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/rocket7plus/webApps/-/config had HTTP Error: 403, The caller does not have permission
+[warn] !  hosting: Authentication error when trying to fetch your current web app configuration, have you run firebase login? 
+[warn] !  hosting: Could not fetch web app configuration and there is no cached configuration on this machine. Check your internet connection and make sure you are authenticated. To continue, you must call firebase.initializeApp({...}) in your code before using Firebase. 
+[debug] [2026-04-26T10:17:20.124Z] Checked if tokens are valid: true, expires at: 1777202238132
+[debug] [2026-04-26T10:17:20.124Z] Checked if tokens are valid: true, expires at: 1777202238132
+[debug] [2026-04-26T10:17:20.124Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/rocket7plus [none]
+[debug] [2026-04-26T10:17:20.424Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/rocket7plus 403
+[debug] [2026-04-26T10:17:20.424Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/rocket7plus {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-04-26T10:17:20.424Z] Request to https://firebase.googleapis.com/v1beta1/projects/rocket7plus had HTTP Error: 403, The caller does not have permission
+[info] +  hosting[rocket7plus]: Local server: http://127.0.0.1:5000 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://127.0.0.1:5000\u001b[22m\u001b[24m"}}
+[warn] !  emulators: The Emulator UI is not starting because none of the running emulators have a UI component. {"metadata":{"emulator":{"name":"hub"},"message":"The Emulator UI is not starting because none of the running emulators have a UI component."}}
+[debug] [2026-04-26T10:17:20.504Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+└─────────────────────────────────────────────────────────────┘
+
+┌──────────┬────────────────┐
+│ Emulator │ Host:Port      │
+├──────────┼────────────────┤
+│ Hosting  │ 127.0.0.1:5000 │
+└──────────┴────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[info] i  hosting: 127.0.0.1 - - [26/Apr/2026:10:19:30 +0000] "GET / HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [26/Apr/2026:10:19:30 +0000] \"GET / HTTP/1.1\" 200 - \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\""}}
+[info] i  hosting: 127.0.0.1 - - [26/Apr/2026:10:19:30 +0000] "GET /favicon.ico HTTP/1.1" 200 - "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [26/Apr/2026:10:19:30 +0000] \"GET /favicon.ico HTTP/1.1\" 200 - \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\""}}
+[info] i  hosting: 127.0.0.1 - - [26/Apr/2026:10:19:45 +0000] "GET /index.html HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [26/Apr/2026:10:19:45 +0000] \"GET /index.html HTTP/1.1\" 200 - \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\""}}
